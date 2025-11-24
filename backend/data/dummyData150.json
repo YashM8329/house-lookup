@@ -1,0 +1,80 @@
+[
+  {
+    "houseNumber": 1,
+    "ownerName": "Ramesh Patel",
+    "contactNumber": "9876543210",
+    "familyMembers": ["Kalpana Patel", "Suresh Patel"],
+    "category": "Residential",
+    "ownerPhoto": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+    "latitude": 23.215001,
+    "longitude": 72.636001,
+    "extraDetails": ""
+  },
+  {
+    "houseNumber": 2,
+    "ownerName": "Mehul Shah",
+    "contactNumber": "9825001122",
+    "familyMembers": ["Pooja Shah", "Aarav Shah"],
+    "category": "Residential",
+    "ownerPhoto": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+    "latitude": 23.215002,
+    "longitude": 72.636002,
+    "extraDetails": ""
+  },
+  {
+    "houseNumber": 3,
+    "ownerName": "Rajesh Trivedi",
+    "contactNumber": "9898012345",
+    "familyMembers": ["Bhavna Trivedi"],
+    "category": "Residential",
+    "ownerPhoto": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+    "latitude": 23.215003,
+    "longitude": 72.636003,
+    "extraDetails": ""
+  },
+  {
+    "houseNumber": 4,
+    "ownerName": "Sanjay Desai",
+    "contactNumber": "9898023456",
+    "familyMembers": ["Hiral Desai", "Dhruv Desai"],
+    "category": "Residential",
+    "ownerPhoto": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+    "latitude": 23.215004,
+    "longitude": 72.636004,
+    "extraDetails": ""
+  },
+  {
+    "houseNumber": 5,
+    "ownerName": "Nirav Thakkar",
+    "contactNumber": "9876501234",
+    "familyMembers": ["Sheetal Thakkar", "Rishabh Thakkar"],
+    "category": "Residential",
+    "ownerPhoto": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+    "latitude": 23.215005,
+    "longitude": 72.636005,
+    "extraDetails": ""
+  },
+  {
+    "houseNumber": 6,
+    "ownerName": "Harish Joshi",
+    "contactNumber": "9825034567",
+    "familyMembers": ["Amisha Joshi"],
+    "category": "Residential",
+    "ownerPhoto": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+    "latitude": 23.215006,
+    "longitude": 72.636006,
+    "extraDetails": ""
+  },
+  {
+    "houseNumber": 7,
+    "ownerName": "Ketan Parmar",
+    "contactNumber": "9819016789",
+    "familyMembers": ["Falguni Parmar", "Krishna Parmar"],
+    "category": "Residential",
+    "ownerPhoto": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+    "latitude": 23.215007,
+    "longitude": 72.636007,
+    "extraDetails": ""
+  }
+  
+]
